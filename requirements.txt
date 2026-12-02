@@ -1,0 +1,5 @@
+# The lab needs only the Python standard library.
+# To run the notebook locally:
+jupyter
+# Optional, for the live-model cell:
+# anthropic
